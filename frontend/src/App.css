@@ -382,3 +382,162 @@ body {
   background-color: #2B4ED6;
   padding-left: 7px;
 }
+
+@media (max-width: 768px) {
+
+ 
+  .poza_testoasa_background,
+  .poza_telefon_background,
+  .poza_grup_background,
+  .logo2,
+  .poza_testoasa_background2,
+  .poza_telefon_background2,
+  .poza_grup_background2,
+  .buton-navbar,
+  .option-register,
+  .title-register,
+  .reg-input,
+  .input-register,
+  .reg-button,
+  .title-login,
+  .option-login,
+  .log-button,
+  .forgot-password-button,
+  .navbar,
+  .bara-mijloc,
+  .text-bara ,
+  .pagina,
+  .redirect-register {
+    min-width: unset;
+    min-height: unset;
+    max-height: none;
+    height: auto;
+  }
+
+  .pagina {
+    height: 1300px;
+  }
+
+  .navbar {
+    height: 80px;
+  }
+
+  .buton-navbar {
+    font-size: 15px;
+    gap: 10px;
+    padding: 5px;
+    margin-right: 5px;
+  }
+  
+  .poza_testoasa_background {
+    width: 150px;
+    height: 180px;
+    top: 6%;
+    left: 1%;
+  }
+
+  .poza_telefon_background {
+    width: 55vw;
+    top: 10%;
+    right: -20%;
+  }
+
+  .poza_grup_background {
+    top: 41%;
+    left: 1%;
+    height: 140px;
+    width: 180;
+  }
+
+  .logo2 {
+    width: 30vw;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .vlogs {
+    font-size: 50px;
+    top: 29%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .bara-mijloc {
+    height: 120px;
+    width: 100%;
+    bottom: -19%;
+  }
+
+  .text-bara {
+  font-weight: 700;
+  font-size: 17px;
+  padding: 10px;
+  }
+
+  .poza_testoasa_background2 {
+    width:180px;
+    top: 62%;
+    right: 10%;
+  }
+
+  .poza_telefon_background2 {
+    width: 200px;
+    height: 300px;
+    bottom: 10%;
+    left: -12%;
+  }
+
+  .poza_grup_background2 {
+    width: 45vw;
+    bottom: -3%;
+    right: 0%;
+  }
+
+  .social-media {
+    left: 0;
+    width: 100%;
+    gap: 25px;
+    bottom: 3%;
+  }
+
+  .iconita-instagram,
+  .iconita-facebook,
+  .iconita-youtube,
+  .iconita-twich {
+    width: 45px;
+    height: 45px;
+  }
+
+  .title-login {
+  font-size: 20px;
+  margin-top: 8%;
+  }
+
+  .option-login {
+  top: 10%;
+  left: 10%;
+  width: 320px;
+  height: 400px;
+  gap: 20px;
+  paddin: 10px;
+  }
+
+  .log-button {
+  font-size: 20px;
+  left: 40%;
+  top: 40%;
+  padding: 10px 60px;
+  }
+
+  .forgot-password-button {
+  font-size: 15px;
+  }
+
+  .redirect-register {
+  font-size: 17px;
+  padding: 4px 35px;
+  color: white;
+  }
+
+}
