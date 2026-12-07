@@ -1,0 +1,36 @@
+Pislaru Eric, proba tehnica departament IT:
+
+   Detalii implementare:
+   
+- In acest proiect am reusit sa termin partea de baza de front end pt desktop si aproape partea pt mobile(fara register), dar si o mica parte de backend (register si log in). Am utilizat npm si vite pt a genera pagina mea web fie doar local fie si network. Codul este scris in react javascript pentru a scrie sturctura HTML si CSS pentru design-ul efectiv al paginii.
+
+   Tehnologii folosite:
+   
+- Frontend: React.js, CSS, Fetch API(pt comunicarea cu serverul;
+- Backend: Node.js, Express.js, MongoDB si Mongoose(pt baza de date si comunicarea cu aceasta) si CORS si Nodemon pt cereri din frontend.
+
+   Frontend:
+ 
+- In partea de frontend am folosit elemente de baza as putea spune, nimic iesit din comun. Mi-am declarat headerul, titlurile unde era cazul si multe div-uri pt a organiza toate butoanele necesare, iar pt background am importat toate imaginile oferite pe figma. Am facut cele 3 butoane specifice atunci cand nu este logat in vreun cont, dar si celelalte pt atunci cand se logeaza un utilizator. Am folosit si o eticheta separat pt a disparea chenarele butoanelor atunci cand se apasa ceva in fundal si am organizat straturile paginii prin z-index astfel ca sa nu am conflicte.
+
+- Am adaptat relaiv si pt ecran de mobil, nu am mai apucat sa fac meniul de register.
+
+   Backend:
+   
+- Partea aceasta mi s-a parut mai grea sincer, am folosit MongoDB pt a crea baza de date, iar apoi am stabilit o schema a fiecarui utilizator in care stochez Nume, nr de tel, email, parola, desi la log in ne trebuie doar mail si parola. 
+- Cand un utilizator doreste sa se inregistreaza se verifica daca toate campurile sunt completate corespunzator, daca exisat deja un utilizator cu mail-ul respectiv, iar daca totul e bine se trimite noul utilizator in baza de date si se afiseaza mesajul de confirmare, respectiv eroare daca ceva nu a funcionat.
+- La log in se cauta daca exista un utilizator cu mail-ul trimis iar daca parola corespunde cu cea din baza de date si se schimba state-ul in utilizator logat daca totul a reusit. Se foloseste local storage din browser pt a nu se deloga automat la refresh.
+
+   Dificultati:
+  
+-Am intampit dificultati atat la partea de frontend cat si cea de backend.
+-La frontend a durat mai mult pana am inteles exact structura si pana am reusit sa organizez asa cum mi-am dorit site-ul, fiind o invatare foarte mult trial and error.
+-La backend a fost mai complicat din punctu de vedere al tehnologiilor folosite, al functiilor, nu am mai lucrat absolut deloc pana acum in backend. M-am blocat destul de mult pana am reusit eventual sa fac bune optiunile de register si log in, am folosit Postman destul de mult pt a testa codul scris de mine, iar in MongoDB Compass am vazut exact baza de date.
+
+   Experienta si ce am invatat:
+ 
+- A fost cu siguranta o experienta interesanta unde am putut sa vad si o noua parte(pt mine) a programarii fata de cea algoritmica pura facuta pana acum atat in primul semestru de facultate cat si la liceu.
+- Am invatat notiuni de baza atat de backend cat si de frontend si cum sa imi structurez un site si ce sta in spatele acestuia si am vazut ca este mult mai complicat decat pare.
+- Am incercat sa fac totul cat mai bine si mi-a placut sa invat lucruri noi de HTML/CSS dar si sa vad cum functioneaza o mini baza de date si sa fac propriul meu sistem de log in / sign up.
+
+   Mi-a placut aceasta proba si mi-a placut sa iau parte la ea afland informatii noi si sper poate sa continui sa ma dezvolt si pe alte parti din IT nu doar in algoritmica!
